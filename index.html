@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhenyu Zhang - Computer Science Student</title>
+  <meta name="description" content="Personal page of Zhenyu Zhang, undergraduate at Xi'an Jiaotong-Liverpool University, Academy of AI and Advanced Technology. Projects in distributed computing, data engineering and machine learning.">
+  <meta name="author" content="Zhenyu Zhang">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">ZZ</span>
+        <span class="brand-text">Zhenyu Zhang</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false"
+              aria-controls="navLinks" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch theme"
+                  title="Switch between light and dark">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2"/>
+              <g stroke-width="1.8" stroke-linecap="round">
+                <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2
+                         M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6
+                         M6.8 17.2l-1.6 1.6"/>
+              </g>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ------------------------------------------------------------ hero -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">BSc Computer Science &middot; Class of 2027</p>
+          <h1>Hi, I am <span class="accent">Zhenyu</span>.<br>
+              I build systems that move data.</h1>
+          <p class="lede">
+            Undergraduate at Xi'an Jiaotong-Liverpool University, Academy of
+            Artificial Intelligence and Advanced Technology. I work on
+            distributed systems, network protocols and data engineering - and I
+            like measuring things properly rather than guessing.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <a class="btn btn-ghost" href="mailto:a3355698249@gmail.com">Get in touch</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>Taicang</strong><span>Jiangsu, China</span></li>
+            <li><strong>CSI205TC</strong><span>Networked systems</span></li>
+            <li><strong>Python &middot; SQL</strong><span>Daily tools</span></li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="card-stack">
+            <div class="pane">
+              <div class="pane-bar"><span></span><span></span><span></span></div>
+              <pre><code>$ traceroute zhenyu.github.io
+ 1  gateway            1.1 ms
+ 2  campus-core       3.4 ms
+ 3  cernet-backbone  12.8 ms
+ 4  github-pages     41.6 ms
+ 5  * * *</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------- about -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num">01</span> About</h2>
+        <div class="about-grid">
+          <div>
+            <p>
+              I am a final-year computer science student at XJTLU's Taicang
+              campus. My coursework has moved steadily towards the parts of
+              computing where correctness is not enough - the system also has to
+              be fast, or reliable under loss, or able to answer a question
+              across a billion rows.
+            </p>
+            <p>
+              That has meant writing a video streaming stack twice, once over TCP
+              and once over UDP, and measuring the difference instead of assuming
+              it; building a relational schema and an OLAP cube for a study
+              planner; and training models where the interesting work was the
+              feature pipeline rather than the algorithm.
+            </p>
+            <p>
+              Outside coursework I am interested in network measurement and in
+              the tooling that makes performance claims reproducible.
+            </p>
+          </div>
+          <aside class="panel">
+            <h3>At a glance</h3>
+            <dl class="facts">
+              <div><dt>University</dt><dd>XJTLU, Taicang</dd></div>
+              <div><dt>Programme</dt><dd>BSc Computer Science</dd></div>
+              <div><dt>Graduating</dt><dd>2027</dd></div>
+              <div><dt>Languages</dt><dd>Chinese, English</dd></div>
+              <div><dt>Currently</dt><dd>Networking &amp; distributed computing</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------- projects -->
+    <section id="projects" class="section section-alt">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num">02</span> Selected projects</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="card-tag">CSI205TC &middot; 2026</p>
+            <h3>Video streaming over TCP and UDP</h3>
+            <p>
+              A Python streaming stack written twice against the raw socket API:
+              length-prefixed framing over TCP, fragmentation and reassembly over
+              UDP. The UDP variant loses 32.8 % of its frames under 1 % packet
+              loss, which is exactly what the fragmentation model predicts.
+            </p>
+            <ul class="chips">
+              <li>Python</li><li>sockets</li><li>Wireshark</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-tag">SOE206TC &middot; 2026</p>
+            <h3>Study-load planning database</h3>
+            <p>
+              A normalised relational schema, an ETL pipeline and a star-schema
+              OLAP cube for a deadline-planning application, with window-function
+              queries for cohort percentiles and collision weeks.
+            </p>
+            <ul class="chips">
+              <li>SQL</li><li>ETL</li><li>star schema</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-tag">AIP202TC &middot; 2026</p>
+            <h3>Regression and classification study</h3>
+            <p>
+              Model comparison on three datasets: radial-basis regression with
+              regularisation, weighted least squares for imbalanced targets, and
+              a Gaussian-process surrogate for expensive objective functions.
+            </p>
+            <ul class="chips">
+              <li>scikit-learn</li><li>NumPy</li><li>matplotlib</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-tag">This page &middot; 2026</p>
+            <h3>github.io site and its network trace</h3>
+            <p>
+              Hand-written HTML, CSS and JavaScript with no external
+              dependencies, deployed on GitHub Pages, then measured: DNS
+              resolution, ICMP latency, the route to the CDN and a packet capture
+              of the TLS handshake.
+            </p>
+            <ul class="chips">
+              <li>HTML/CSS</li><li>JavaScript</li><li>GitHub Pages</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------------- skills -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <h2 class="section-title"><span class="num">03</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Systems and networking</h3>
+            <ul>
+              <li>TCP/IP, UDP, DNS, HTTP/1.1 and HTTP/2</li>
+              <li>Socket programming, framing, fragmentation</li>
+              <li>Wireshark and tshark, pcap analysis</li>
+              <li>Latency and throughput measurement</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data</h3>
+            <ul>
+              <li>Relational design, normalisation, indexing</li>
+              <li>SQL window functions, OLAP star schemas</li>
+              <li>ETL pipelines and data validation</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Programming and ML</h3>
+            <ul>
+              <li>Python, Java, C, JavaScript</li>
+              <li>NumPy, pandas, scikit-learn, matplotlib</li>
+              <li>Reproducible experiment harnesses</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------- contact -->
+    <section id="contact" class="section section-alt">
+      <div class="wrap contact-wrap">
+        <h2 class="section-title"><span class="num">04</span> Contact</h2>
+        <p class="contact-lede">
+          Happy to talk about distributed systems, data engineering, or anything
+          that involves measuring a network.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:a3355698249@gmail.com">a3355698249@gmail.com</a>
+          <a href="https://github.com/" rel="noopener">GitHub</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Zhenyu Zhang</p>
+      <p>Hand-written HTML, CSS and JavaScript &middot; served by GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
